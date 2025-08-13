@@ -1,0 +1,14 @@
+{
+  "name": "ptit_cntt3_it104_session7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bai1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
